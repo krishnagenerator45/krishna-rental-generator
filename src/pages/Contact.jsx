@@ -14,12 +14,14 @@ function Contact() {
   const [sending, setSending] = useState(false);
 
   const generators = [
-    "Silent 25 kVA – Weddings & Events",
-    "Heavy-Duty 125 kVA – Construction",
-    "Compact 15 kVA – Shops",
-    "Portable 40 kVA – Film Shoots",
-    "Emergency 60 kVA – Hospitals",
-  ];
+  "125 kVA",
+  "82 kVA",
+  "62.5 kVA",
+  "50 kVA",
+  "30 kVA",
+  "10 kVA"
+];
+
 
   const handleChange = (e) => {
     const { name, value } = e.target;
